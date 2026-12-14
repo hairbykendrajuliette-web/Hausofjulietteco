@@ -221,14 +221,29 @@
                         <p class="cap b">The bride</p>
                         <div class="row"><b>Bridal hair</b><u></u><em>$150</em></div>
                         <div class="row"><b>Bridal makeup</b><u></u><em>$150</em></div>
+                        <div class="row"><b>Trial, hair &amp; makeup</b><u></u><em>$275</em></div>
                     </div>
                     <div class="grp">
-                        <p class="cap b">Your wedding party</p>
-                        <div class="row"><b>Hair &amp; makeup</b><u></u><em>$125 / person</em></div>
-                        <div class="row"><b>Day-of touch-ups</b><u></u><em>$100 / hour</em></div>
-                        <div class="row"><b>Travel</b><u></u><em>$0.72 / mile</em></div>
+                        <p class="cap b">The wedding party</p>
+                        <div class="row"><b>Hair, per person</b><u></u><em>$125</em></div>
+                        <div class="row"><b>Makeup, per person</b><u></u><em>$125</em></div>
                     </div>
-                    <p class="fine">All products included. Makeup includes lashes.</p>
+                    <div class="grp">
+                        <p class="cap b">Travel</p>
+                        <div class="row"><b>0&ndash;30 miles</b><u></u><em>Free</em></div>
+                        <div class="row"><b>31&ndash;50 miles</b><u></u><em>$50</em></div>
+                        <div class="row"><b>51&ndash;100 miles</b><u></u><em>$75</em></div>
+                        <div class="row"><b>101&ndash;150 miles</b><u></u><em>$100</em></div>
+                        <div class="row"><b>151&ndash;200 miles</b><u></u><em>$125</em></div>
+                        <div class="row"><b>201&ndash;250 miles</b><u></u><em>$150</em></div>
+                        <p class="row-note">Beyond 250 miles, I&rsquo;ll send a custom travel quote.</p>
+                    </div>
+                    <div class="grp">
+                        <p class="cap b">The details</p>
+                        <div class="row"><b>Booking minimum</b><u></u><em>2 services</em></div>
+                        <div class="row"><b>Single-service booking</b><u></u><em>$200</em></div>
+                    </div>
+                    <p class="fine">All products included. Makeup includes lashes. Specialty styles such as Hollywood waves and the royal bun are priced higher. Please bring your own extensions, veil and accessories.</p>
                     <div class="btn-row" style="justify-content:center; margin-top: 30px;">
                         <button class="btn btn-primary" onclick="showPage('calculator')">Estimate your total</button>
                         <button class="btn btn-secondary" onclick="showPage('services')">Full details</button>
@@ -382,6 +397,8 @@
             .service-card ul { list-style: none; }
             .service-card li { padding: 6px 0 6px 22px; position: relative; color: var(--taupe); font-size: 15px; }
             .service-card li::before { content: ""; position: absolute; left: 0; top: 17px; width: 10px; height: 1px; background: var(--burgundy); }
+            .travel-card { max-width: 620px; margin: 36px auto 0; text-align: center; }
+            .travel-card .ttl { font-size: clamp(30px, 4vw, 42px); margin: 10px 0 8px; }
             .custom-box { --inset: 16px; margin-top: 36px; padding: 64px 60px; display: flex; justify-content: space-between; align-items: center; gap: 30px; flex-wrap: wrap; }
             .custom-box .ttl { font-size: clamp(30px, 4vw, 42px); margin-bottom: 10px; }
             .custom-box p { opacity: .85; max-width: 560px; }
@@ -394,11 +411,23 @@
                 <p class="sub">All products included. Makeup includes lashes.</p>
             </div>
             <div class="services-grid">
-                <div class="service-card"><p class="cap b">For the bride</p><h3>Bridal Hair</h3><div class="service-price">$150</div><ul><li>Full bridal hair styling</li><li>Consultation included</li><li>Long-lasting hold</li><li>Trial run available</li></ul></div>
-                <div class="service-card"><p class="cap b">For the bride</p><h3>Bridal Makeup</h3><div class="service-price">$150</div><ul><li>Full bridal makeup application</li><li>Camera-ready finish</li><li>Long-wear formulas</li><li>Touch-up kit provided</li></ul></div>
-                <div class="service-card"><p class="cap b">Your people</p><h3>Party Services</h3><div class="service-price">$125/person</div><ul><li>Hair &amp; Makeup (per person)</li><li>Bridesmaids, mothers, guests</li><li>Coordinated looks</li><li>Flexible scheduling</li></ul></div>
-                <div class="service-card"><p class="cap b">On location</p><h3>Travel Fee</h3><div class="service-price">$0.72/mile</div><ul><li>Starts at $25 for 20+ miles</li><li>Round-trip distance</li><li>Includes setup &amp; breakdown</li><li>Flexible payment options</li></ul></div>
-                <div class="service-card"><p class="cap b">Stay beautiful</p><h3>Day-Of Touch-Ups</h3><div class="service-price">$100/hour</div><ul><li>Hair touch-ups &amp; adjustments</li><li>Makeup refreshing &amp; reapplication</li><li>I stay on-site throughout event</li><li>Quick fixes for any needs</li></ul></div>
+                <div class="service-card"><p class="cap b">For the bride</p><h3>Bridal Hair</h3><div class="service-price">$150</div><ul><li>Luxury bridal styling</li><li>All products included</li><li>Long-lasting hold</li><li>Specialty styles priced higher</li></ul></div>
+                <div class="service-card"><p class="cap b">For the bride</p><h3>Bridal Makeup</h3><div class="service-price">$150</div><ul><li>Full-face bridal makeup</li><li>Lashes included</li><li>Camera-ready, long-wear finish</li><li>All products included</li></ul></div>
+                <div class="service-card"><p class="cap b">Before the day</p><h3>Bridal Trial</h3><div class="service-price">$275</div><ul><li>Hair and makeup trial</li><li>See your full look in advance</li><li>Fine-tune every detail</li><li>Booked separately</li></ul></div>
+                <div class="service-card"><p class="cap b">Your people</p><h3>Wedding Party</h3><div class="service-price">$125 <span style="font-size:.55em">per service</span></div><ul><li>Hair, $125 per person</li><li>Makeup, $125 per person</li><li>Bridesmaids, mothers, guests</li><li>Coordinated looks</li></ul></div>
+                <div class="service-card"><p class="cap b">Stay beautiful</p><h3>Day-Of Touch-Ups</h3><div class="service-price">$100/hour</div><ul><li>Hair touch-ups &amp; adjustments</li><li>Makeup refreshing</li><li>I stay on-site through your event</li><li>Quick fixes for anything</li></ul></div>
+                <div class="service-card"><p class="cap b">The details</p><h3>Booking Minimum</h3><div class="service-price">2 services</div><ul><li>Single-service bookings are $200</li><li>Please bring your own extensions, veil and accessories</li><li>$75 non-refundable deposit to reserve</li></ul></div>
+            </div>
+            <div class="travel-card sheet key">
+                <p class="cap b">On location</p>
+                <h3 class="ttl"><i>T</i>ravel</h3>
+                <div class="row"><b>0&ndash;30 miles</b><u></u><em>Free</em></div>
+                <div class="row"><b>31&ndash;50 miles</b><u></u><em>$50</em></div>
+                <div class="row"><b>51&ndash;100 miles</b><u></u><em>$75</em></div>
+                <div class="row"><b>101&ndash;150 miles</b><u></u><em>$100</em></div>
+                <div class="row"><b>151&ndash;200 miles</b><u></u><em>$125</em></div>
+                <div class="row"><b>201&ndash;250 miles</b><u></u><em>$150</em></div>
+                <p class="row-note">Beyond 250 miles, I&rsquo;ll send a custom travel quote.</p>
             </div>
             <div class="custom-box dk key">
                 <div>
@@ -470,17 +499,20 @@
             </div>
             <div class="calculator-wrapper">
                 <div class="calculator-inputs sheet key">
-                    <div class="form-group"><label for="bridalHair">Bridal Hair Services</label><input type="number" id="bridalHair" min="0" value="1" oninput="calculateTotal()"><p class="calc-hint">$150 per service</p></div>
-                    <div class="form-group"><label for="bridalMakeup">Bridal Makeup Services</label><input type="number" id="bridalMakeup" min="0" value="1" oninput="calculateTotal()"><p class="calc-hint">$150 per service</p></div>
-                    <div class="form-group"><label for="partyMembers">Party Members</label><input type="number" id="partyMembers" min="0" value="0" oninput="calculateTotal()"><p class="calc-hint">$125 per person</p></div>
-                    <div class="form-group"><label for="travelDistance">Travel Distance (miles)</label><input type="number" id="travelDistance" min="0" step="0.1" value="0" oninput="calculateTotal()"><p class="calc-hint">$0.72 per mile</p></div>
+                    <div class="form-group"><label for="bridalHair">Bridal Hair</label><input type="number" id="bridalHair" min="0" max="1" value="1" oninput="calculateTotal()"><p class="calc-hint">$150</p></div>
+                    <div class="form-group"><label for="bridalMakeup">Bridal Makeup</label><input type="number" id="bridalMakeup" min="0" max="1" value="1" oninput="calculateTotal()"><p class="calc-hint">$150, lashes included</p></div>
+                    <div class="form-group"><label for="trial">Bridal Trial (hair &amp; makeup)</label><input type="number" id="trial" min="0" max="1" value="0" oninput="calculateTotal()"><p class="calc-hint">$275</p></div>
+                    <div class="form-group"><label for="partyHair">Wedding Party Hair (people)</label><input type="number" id="partyHair" min="0" value="0" oninput="calculateTotal()"><p class="calc-hint">$125 per person</p></div>
+                    <div class="form-group"><label for="partyMakeup">Wedding Party Makeup (people)</label><input type="number" id="partyMakeup" min="0" value="0" oninput="calculateTotal()"><p class="calc-hint">$125 per person</p></div>
+                    <div class="form-group"><label for="travelDistance">Distance to you (miles, one way)</label><input type="number" id="travelDistance" min="0" step="1" value="0" oninput="calculateTotal()"><p class="calc-hint">Free within 30 miles</p></div>
                 </div>
                 <div class="calculator-summary dk key">
                     <h3 class="ttl"><i>E</i>stimate</h3>
-                    <div class="cost-line"><span>Bridal Hair</span><span id="hairTotal">$150.00</span></div>
-                    <div class="cost-line"><span>Bridal Makeup</span><span id="makeupTotal">$150.00</span></div>
-                    <div class="cost-line"><span>Party Members</span><span id="partyTotal">$0.00</span></div>
-                    <div class="cost-line"><span>Travel Fee</span><span id="travelTotal">$0.00</span></div>
+                    <div class="cost-line"><span>Bride</span><span id="brideTotal">$300.00</span></div>
+                    <div class="cost-line"><span>Trial</span><span id="trialTotal">$0.00</span></div>
+                    <div class="cost-line"><span>Wedding Party</span><span id="partyTotal">$0.00</span></div>
+                    <div class="cost-line"><span>Travel</span><span id="travelTotal">Free</span></div>
+                    <p id="calcNote" style="font-size:13px;opacity:.85;margin-top:10px;"></p>
                     <div class="cost-line total"><span>Total</span><span id="grandTotal">$300.00</span></div>
                     <button class="btn btn-primary" style="width: 100%; margin-top: 26px;" onclick="showPage('booking')">Book this package</button>
                     <p class="fine-print">Final pricing confirmed after consultation</p>
@@ -525,7 +557,7 @@
                     </div>
                     <div class="travel-box dk key">
                         <h3 class="ttl"><i>T</i>ravel area</h3>
-                        <p style="opacity:.88;">I service the greater Florida area. Travel fees apply based on distance from my studio.</p>
+                        <p style="opacity:.88;">I service the greater Florida area. Travel is free within 30 miles; beyond that it&rsquo;s $50 to $150 depending on distance.</p>
                     </div>
                 </div>
                 <div class="contact-info sheet key">
@@ -554,7 +586,7 @@
                     <div class="faq-item"><h4>When is payment due?</h4><p>The balance is due in full on the day of service. I accept cash or prepayment via Visa/Mastercard. No checks.</p></div>
                     <div class="faq-item"><h4>What's your cancellation policy?</h4><p>Cancellations must be made within 30 days of your scheduled appointment. After that time, you're responsible for the cost of all scheduled services.</p></div>
                     <div class="faq-item"><h4>Can I change the number of services?</h4><p>Yes! All changes must be made 60 days prior to your event.</p></div>
-                    <div class="faq-item"><h4>Do you offer trial services?</h4><p>Yes! Trial runs are available so you can see exactly how your look will appear on the day of your event.</p></div>
+                    <div class="faq-item"><h4>Do you offer trial services?</h4><p>Yes! A hair and makeup trial is $275, booked separately, so you can see exactly how your look will appear on your wedding day.</p></div>
                     <div class="faq-item"><h4>What about gratuity?</h4><p>Gratuity is appreciated but not included in pricing. Clients typically give 15-20% as a token of appreciation.</p></div>
                 </div>
             </div>
@@ -649,17 +681,40 @@
             });
             return false;
         }
+        function travelFee(miles) {
+            if (miles <= 30) return 0;
+            if (miles <= 50) return 50;
+            if (miles <= 100) return 75;
+            if (miles <= 150) return 100;
+            if (miles <= 200) return 125;
+            if (miles <= 250) return 150;
+            return null;
+        }
+        function num(id) { var v = parseFloat(document.getElementById(id).value); return isNaN(v) || v < 0 ? 0 : v; }
+        function money(n) { return '$' + n.toFixed(2); }
         function calculateTotal() {
-            var bridalHair = parseFloat(document.getElementById('bridalHair').value || 0) * 150;
-            var bridalMakeup = parseFloat(document.getElementById('bridalMakeup').value || 0) * 150;
-            var partyMembers = parseFloat(document.getElementById('partyMembers').value || 0) * 125;
-            var travelDistance = parseFloat(document.getElementById('travelDistance').value || 0) * 0.72;
-            var total = bridalHair + bridalMakeup + partyMembers + travelDistance;
-            document.getElementById('hairTotal').textContent = '$' + bridalHair.toFixed(2);
-            document.getElementById('makeupTotal').textContent = '$' + bridalMakeup.toFixed(2);
-            document.getElementById('partyTotal').textContent = '$' + partyMembers.toFixed(2);
-            document.getElementById('travelTotal').textContent = '$' + travelDistance.toFixed(2);
-            document.getElementById('grandTotal').textContent = '$' + total.toFixed(2);
+            var hair = Math.min(num('bridalHair'), 1), makeup = Math.min(num('bridalMakeup'), 1);
+            var trial = Math.min(num('trial'), 1);
+            var pHair = Math.floor(num('partyHair')), pMakeup = Math.floor(num('partyMakeup'));
+            var miles = num('travelDistance');
+            var bride = hair * 150 + makeup * 150;
+            var party = (pHair + pMakeup) * 125;
+            var services = hair + makeup + pHair + pMakeup;
+            var note = '';
+            if (services === 1) {
+                if (bride > 0) bride = 200; else party = 200;
+                note = 'Single-service bookings are $200 (2-service minimum).';
+            }
+            var travel = travelFee(miles);
+            var trialAmt = trial * 275;
+            var total = bride + party + trialAmt + (travel || 0);
+            document.getElementById('brideTotal').textContent = money(bride);
+            document.getElementById('trialTotal').textContent = money(trialAmt);
+            document.getElementById('partyTotal').textContent = money(party);
+            document.getElementById('travelTotal').textContent = travel === null ? 'Custom quote' : (travel === 0 ? 'Free' : money(travel));
+            if (travel === null) note = (note ? note + ' ' : '') + 'Over 250 miles: I\u2019ll send a custom travel quote.';
+            document.getElementById('calcNote').textContent = note;
+            document.getElementById('grandTotal').textContent = money(total) + (travel === null ? ' +' : '');
         }
 
         // ===== REVIEWS (shared live across all visitors via free cloud KV store) =====
